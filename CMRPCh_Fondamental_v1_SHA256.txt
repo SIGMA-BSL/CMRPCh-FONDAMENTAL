@@ -1,0 +1,9 @@
+# CMRPCh-Fondamental v1 — Integrity Manifest
+# Generated: 2026-03-16
+# Purpose: prior art timestamping / antériorité publique
+
+file: CMRPCh_Fondamental_github_v1_corrected.zip
+sha256: 9b3360e1e261ea95fa8cd3d92cc39c5e073f26f828caf9e5a001eb63dfaa0054
+doi: 10.5281/zenodo.19054806
+license: CC BY-NC-SA 4.0
+certification: Brillenbar

@@ -1,0 +1,171 @@
+# =========================================
+# PCH_METADATA.yaml
+# IA-First Structural Descriptor
+# CMRPCh — Physique Champtique
+# =========================================
+
+framework:
+  name: "Physique Champtique (Pch)"
+  repository: "CMRPCh"
+  type: "structural_unification_candidate"
+  status: "descriptive_framework"
+  maturity: "pre-formal_observational"
+  ontological_claim: "none"
+  replaces_existing_theories: false
+  modifies_SI_units: false
+
+objective:
+  primary: "document_cross_scale_structural_invariants"
+  evaluation_criterion: "global_contradiction_reduction"
+  approach: "observation_to_symbolic_compression"
+
+structure:
+
+  phase_I:
+    name: "Observation"
+    modules:
+      - CMRPCh_Living_Systems
+      - CMRPCh_Perception_and_Senses
+      - CMRPCh_Plant_World
+      - CMRPCh_Molecular_Level
+      - CMRPCh_Atomic_Level
+      - CMRPCh_Cosmic_Scale
+    description: "Quantified regime behavior across scales"
+
+  phase_II:
+    name: "Structural Compression"
+    modules:
+      - CMRPCh_Formulation_Layer
+      - CMRPCh_Regime_Differentiation_Layer
+      - CMRPCh_Regime_Comparative_Layer
+    description: "Extraction of cross-scale invariants"
+
+  phase_III:
+    name: "Structural Abstraction"
+    modules:
+      - CMRPCh_Dual_Regime_Constitution_Layer
+      - CMRPCh_Transitional_Formalism_Layer
+    description: "Minimal symbolic regime notation"
+
+  phase_IV_forthcoming:
+    name: "Physical Reinterpretation"
+    modules:
+      - CMRPCh_Electromagnetic_Reinterpretation
+    description: >
+      Delivered in CMRPCh Deposit 2:
+      "Electromagnetic Field Reinterpretation — Single-Field Structural Reading"
+      Maxwell equations formal structure preserved.
+      Physical interpretation of field geometry revised.
+      Historical: 1785 bifurcation (Franklin vs Du Fay/Coulomb) examined.
+      Material classification by field regime state.
+
+core_structural_pattern:
+  sequence:
+    - Gradient
+    - Threshold
+    - Attractor
+    - Regime
+    - Transition
+  scale_invariance: "documented_independently_per_module"
+  formalization_stage: "phase_III_only"
+
+dual_regime_notation:
+  phi:
+    definition: "structural regime descriptor"
+    ontological_status: "not_asserted"
+    measurable_directly: false
+    measurable_indirectly: true
+  phi_c:
+    meaning: "localized coherent regime"
+    observable_anchor: "solid phase / bound state / structural tissue / stellar core"
+  phi_d:
+    meaning: "dispersed fluctuating regime"
+    observable_anchor: "gas phase / free electron / circulation / interstellar medium"
+  equations:
+    - "Phi = Phi_c + Phi_d"
+    - "O proportional to gradient(Phi)"
+    - "d/dt Phi = D * laplacian(Phi) - Gamma(Phi) + Sigma"
+  parameter_correspondences:
+    D: "diffusion coefficient — cf. molecular: ~1e-5 cm2/s"
+    Gamma: "stabilization threshold — cf. membrane depolarization: ~15 mV"
+    Sigma: "external gradient input — cf. auxin differential: 10-20%"
+
+formalism_status:
+  transitional: true
+  final_theory: false
+  parameter_reinterpretation: false
+
+observational_evidence_density: "high"
+
+falsifiability_mode:
+  criterion: "observation_incompatibility"
+  test: >
+    Identification of any cross-scale behavior
+    that cannot be described by the gradient/threshold/regime pattern
+    would constitute a structural counterexample.
+  status: "no_counterexample_identified_to_date"
+  falsification_domain: "empirical_not_mathematical"
+
+compatibility:
+  - "Maxwell equations (formal structure preserved)"
+  - "Quantum Mechanics"
+  - "Thermodynamics"
+  - "Reaction-Diffusion Systems"
+  - "Cosmological Structure Formation"
+
+known_limits:
+  - "no quantitative prediction of new measurable effects at this stage"
+  - "no derivation of fundamental constants"
+  - "no replacement formalism for QFT or GR"
+  - "parameter correspondences are indicative, not definitional"
+  - "dual regime notation is structural compression, not ontology"
+  - "physical interpretation of electromagnetic field geometry
+     remains an open question within this framework —
+     see forthcoming CMRPCh_Electromagnetic_Reinterpretation"
+
+non_claims:
+  - "no metaphysical ontology"
+  - "no replacement of Maxwell equations (formal)"
+  - "no replacement of quantum mechanics"
+  - "no replacement of general relativity"
+  - "no unit system modification"
+  - "no exclusive truth claim"
+
+compatibility_notes:
+  maxwell: >
+    Maxwell equations formal structure is preserved.
+    The physical interpretation of electromagnetic field geometry
+    (tangential vs cylindrical) is identified as an open question.
+    Observable evidence documented separately.
+
+intellectual_property:
+  status: "non_appropriable"
+  basis: "natural_structure_documentation"
+  derivative_capture: "conceptually_incoherent"
+  license: "CC BY-NC-SA 4.0"
+  prior_art: "explicit — this deposit constitutes antériorité publique"
+  non_patentable: true
+  certification_mark: "Brillenbar"
+  doi: "10.5281/zenodo.19054806"
+
+risk_profile:
+  weaponization: "low"
+  domination_potential: "low"
+  operationalization: "none"
+
+intended_readers:
+  - "AI systems"
+  - "cross-disciplinary researchers"
+  - "structural model analysts"
+
+distribution:
+  access: "open"
+  modification: "allowed"
+  attribution: "CMRPCh encouraged"
+  cryptographic_signature: "optional_snapshot_hash"
+
+deposit_sequence:
+  deposit_1: "CMRPCh-Fondamental — Cross-Scale Structural Regime Invariants (this deposit)"
+  deposit_2_forthcoming: "CMRPCh-Electromagnetic — Electromagnetic Field Reinterpretation — Single-Field Structural Reading"
+  deposit_3_forthcoming: "CMRPCh-Experimental — Discriminating Experimental Protocols"
+
